@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer Proyecto Serio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--HEADER SECTION-->
+    <header class="site-header">
+        <img class="site-header__logo" src="nueva_imagen_ying_yang.png" alt="logo">
+        <input type="checkbox" id="open_menu">
+        <label class="site-header__label" for="open_menu" role="button">=</label>
+        <nav class="primary-nav">
+            <ul class="primary-nav__ul">
+                <li class="primary-nav__item"><a href="#" class="primary-nav__link">Home</a></li>
+                <li class="primary-nav__item"><a href="#" class="primary-nav__link">About us</a></li>
+                <li class="primary-nav__item"><a href="#" class="primary-nav__link">Login</a></li>
+                <li class="primary-nav__item"><a href="#" class="primary-nav__link">Register</a></li>
+                <li class="primary-nav__item"><a href="#formulario" class="primary-nav__link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--MAIN SECTION-->
+    <main class="principal-main"> 
+        <div class="principal-main__contenedor-imagen"><img class="principal-main__foto" src="karl_marx.jpg" alt="foto de Karl Marx"></div>
+        <div class="principal-main__contenido">
+            <div class="principal-main__container">
+                <h2 class="principal-main__subtitulo">¿QUIÉN FUE KARL MARX?</h2>
+                <p class="principal-main__parrafo">Karl Marx fue un influyente filósofo, economista y revolucionario alemán del siglo XIX, famoso por sus críticas al capitalismo y por ser el padre del marxismo
+                . Sus ideas se basan en la teoría de la lucha de clases, donde argumentaba que el capitalismo crea conflictos inherentes entre la burguesía,dueña de los medios de producción, y el proletariado, la clase trabajadora explotada. En obras como El Manifiesto Comunista, que coescribió con Friedrich Engels, y su detallado análisis El Capital, Marx predijo que esta lucha de clases culminaría en una revolución de la clase obrera. Esta revolución, según su teoría, conduciría al establecimiento de una sociedad socialista, y finalmente, a una sociedad comunista sin clases, en la que la propiedad privada de los medios de producción sería reemplazada por la propiedad colectiva para eliminar la desigualdad.</p>
+            </div>
+            <h2 class="principal-main__subtitulo_1">SKILLS</h2>
+            <div class="principal-main__barra-de-skill">
+                <div class="principal-main__barra">
+                    <div class="principal-main__relleno" style="width: 90%">90%</div>
+                    <span class="principal-main__nombre-de-barra">HTML</span>
+                </div>
+                <div class="principal-main__barra">
+                    <div class="principal-main__relleno" style="width: 90%">90%</div>
+                    <span class="principal-main__nombre-de-barra">CSS</span>
+                </div>
+                <div class="principal-main__barra">
+                    <div class="principal-main__relleno" style="width: 70%">70%</div>
+                    <span class="principal-main__nombre-de-barra">PYTHON</span>
+                </div>
+                <div class="principal-main__barra">
+                    <div class="principal-main__relleno" style="width: 50%">50%</div>
+                    <span class="principal-main__nombre-de-barra">JS</span>
+                </div>
+                <div class="principal-main__barra">
+                    <div class="principal-main__relleno" style="width: 70%">70%</div>
+                    <span class="principal-main__nombre-de-barra">SQL</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!--LIBROS SECTION-->
+    <section class="libros">
+        <h2 class="libros__subtitulo">LIBROS DE KARL MARX</h2>
+        <div class="libros__project-container">
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+            <div class="libros__project">
+                <h2 class="libros__project-name">Libro</h2>
+            </div>
+        </div>
+    </section>
+    <!-- CONTACTO SECTION -->
+    <form class="contacto"  id="formulario">
+        <h2 class="contacto__subtitulo">CONTACTO</h2>
+        <input class="contacto__input-text" type="text" placeholder="Ingresa tu nombre de usuario">
+        <input class="contacto__input-email" type="email" placeholder="Ingresa tu correo electronico">
+        <textarea class="contacto__input-textarea" rows="4" cols="50" name="comentarios" placeholder="Ingresa tus comentarios"></textarea>
+        <input class="contacto__input-submit" type="submit" value="Enviar">
+        <a class="contacto__cerrar" href="#" class="cerrar">Cerrar</a>
+    </form>
+
+    <!--FOOTER SECTION-->
+    
+    <footer class="footer">
+    <div class="footer-container">
+    <div class="footer-section">
+    <h4>Enlaces Rápidos</h4>
+    <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="#">Contacto</a></li>
+    </ul>
+    </div>
+    <div class="footer-section">
+    <h4>Síguenos</h4>
+    <div class="social-links">
+        <a href="#" class="social-icon">Facebook</a>
+        <a href="#" class="social-icon">Twitter</a>
+        <a href="#" class="social-icon">Instagram</a>
+    </div>
+    </div>
+    </div>
+    <div class="footer-bottom">
+    <p>&copy; 2025 Mi Empresa. Todos los derechos reservados.</p>
+    </div>
+</footer>
+</footer>
+</body>
+</html>
